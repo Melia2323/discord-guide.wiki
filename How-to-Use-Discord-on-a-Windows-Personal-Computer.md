@@ -23,7 +23,7 @@ The name of the channel indicates the topic of the conversation. If you click on
 
 **Text channels** have a hashtag in front of the channel name.
 
-![This is a text channel.](https://github.com/Melia2323/user-assistance/blob/main/Discord_Text_Channel.PNG)
+![This is a text channel.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/Discord_Text_Channel.PNG)
 
 The conversation in a text channel is text-based, but may include:
 
@@ -43,7 +43,7 @@ The conversation in an audio channel is voice and/or video based and may include
 
 When an audio channel is in use, you will see the profile pictures of other members currently in the channel.
 
-![When an audio channel in use.](https://github.com/Melia2323/user-assistance/blob/main/Discord_Audio_Channel_In_Use.PNG)
+![When an audio channel in use.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/Discord_Audio_Channel_In_Use.PNG)
 
 [Return to Table of Contents](#Table-of-contents)
 
@@ -59,7 +59,7 @@ When an audio channel is in use, you will see the profile pictures of other memb
 
 Your message will appear above the message text box. You have joined the conversation.
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-message-text-box-small.PNG" width="600">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-message-text-box.PNG" width="600">
 
 ## How do I Chat in an Audio Channel?
 
@@ -69,13 +69,13 @@ Your profile picture and username will appear under the audio channel.
 
 *Note:* The grey mute and deafen symbols next to your profile picture in the audio channel are not interactive buttons and only show whether you are muted or deafened. To mute/unmute or deafen/undeafen, you must click on the buttons located at the bottom of your screen.
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-enter-audio-arrow.PNG" width="625">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-enter-audio-arrow.PNG" width="625">
 
 ## How Do I Exit an Audio Channel?
 
 1. Click on the **Disconnect** button.
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-leave-audio-channel-arrow.PNG" width="450">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-leave-audio-channel-arrow.PNG" width="450">
 
 ## Direct Messages
 
@@ -113,13 +113,13 @@ Instead of a single profile picture and username, a **Group Direct Message** con
 
 2. Click on the **Reply** button. It looks like an arrow.
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-reply-to-comment-arrow.PNG" width="750">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-reply-to-comment-arrow.png" width="750">
 
 3. Type your message in the message text box, then press enter.
 
 Your reply will appear with a link to the original message. 
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-reply-looks-like-this.PNG" width="750">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-reply-looks-like-this.PNG" width="750">
 
 *Note:* If you click on the link, it will take you to the original message.
 
@@ -129,7 +129,7 @@ Your reply will appear with a link to the original message.
 
 2. To open the message context menu, click on the **More** button. It looks like three dots.
 
-![Three dots to open context menu.](https://github.com/Melia2323/user-assistance/blob/main/discord-delete-message-arrow.PNG)
+![Three dots to open context menu.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-delete-message-arrow.PNG)
 
 3. Select **Delete Message** at the bottom of the context menu.
 
@@ -147,7 +147,7 @@ To add an emoji to another member's message:
 
 2. Click on the **Add Reaction** button. It looks like a smiley face with a plus sign in the upper right corner.
 
-![This is a reaction button.](https://github.com/Melia2323/user-assistance/blob/main/discord-add-reaction-arrow.PNG)
+![This is a reaction button.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-add-reaction-arrow.png)
 
 3. Click on the emoji you want from the pop-up menu.
 
@@ -161,7 +161,7 @@ A ping is a message to another community member meant to draw their attention to
 
 2. Begin typing the username of the member you want to ping. Continue to type the username until the desired name and profile picture appear over the message text box.
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-ping.PNG" width="250">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping.PNG" width="250">
 
 3. Click on the desired name.  *Optional:* You can send a ping to an entire group, such as **@Moderators** or **@Administrators**. If you do not see an option to send to an entire group, the option may be restricted by channel permissions.
 
@@ -170,15 +170,15 @@ A ping is a message to another community member meant to draw their attention to
 Discord will:
 * notify the pinged community member that they have new mentions
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-ping-new-mentions.PNG" width="250">  
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-new-mentions.PNG" width="250">  
 
 * place a red number next to the channel containing the ping 
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-ping-channel-red-number.PNG" width="250">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-channel-red-number.PNG" width="250">
 
 * highlight the ping itself in yellow 
 
-![This is what a ping looks like.](https://github.com/Melia2323/user-assistance/blob/main/discord-ping-yellow.PNG)
+![This is what a ping looks like.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-yellow.PNG)
 
 *Note:* Depending on the member's notification settings, they may also receive an audio notification on their phone.
 

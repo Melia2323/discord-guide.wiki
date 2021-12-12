@@ -33,7 +33,7 @@ The conversation in a text channel is text-based, but may include:
 
 **Audio channels** have a speaker in front of the channel name. 
 
-![This is an audio channel.](https://github.com/Melia2323/user-assistance/blob/main/Discord_Audio_Channel.PNG) 
+![This is an audio channel.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/Discord_Audio_Channel.PNG) 
 
 The conversation in an audio channel is voice and/or video based and may include:
   

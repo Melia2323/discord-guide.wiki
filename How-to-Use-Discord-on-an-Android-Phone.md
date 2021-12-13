@@ -77,7 +77,7 @@ Your message will appear above the message text box. You have joined the convers
 
 Your profile picture and username will appear under the audio channel.
 
-![Profile picture and username under the audio channel.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-audio-channel-in-use.jpg)
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-audio-channel-in-use.jpg" width="250">
 
 ### How Do I Exit Voice Chat?
 

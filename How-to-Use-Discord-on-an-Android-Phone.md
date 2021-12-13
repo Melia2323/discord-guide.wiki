@@ -51,17 +51,25 @@ When an audio channel is in use, you will see the profile pictures of other memb
 ## How do I Chat in a Text Channel?
 
 1. Touch the name of the channel. 
+
 2. Type your message in the message text box.
+
 3. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
 
 Your message will appear above the message text box. You have joined the conversation.
+
+![This is the message textbox.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-message-textbox-arrow.PNG)
 
 ## How do I Chat in an Audio Channel?
 
 ### Voice Chat
 
 1. Touch the name of the audio channel where you want to join the conversation. 
+
 2. A pop-up window will appear. Touch the **Join Voice** button.
+
+![This is the Join Voice button.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-join-vc-arrow.PNG)
+
 3. A second pop-up window may appear asking whether you will allow Discord to record audio. To set the permissions, touch the appropriate choice:
  * While using the app
  * Only this time
@@ -69,24 +77,37 @@ Your message will appear above the message text box. You have joined the convers
 
 Your profile picture and username will appear under the audio channel.
 
-### Video Chat
+![Profile picture and username under the audio channel.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-audio-channel-in-use.jpg)
+
+### How Do I Exit Voice Chat?
+
+1. Click on the **Disconnect** button.
+
+![Disconnect button to leave voice chat.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-leave-audio-channel-arrow.PNG)
+
+### Video Call
 
 1. Touch the name of the audio channel where you want to join the conversation. 
+
 2. A pop-up window will appear. Touch the video button.
+
+![This is the join video button.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-join-video-arrow.PNG)
+
 3. A second pop-up window may appear asking whether you will allow Discord to take pictures and record video. To set the permissions, touch the appropriate choice:
  * While using the app
  * Only this time
  * Deny 
+
 4. A third pop-up window may appear asking whether you will allow Discord to record audio. To set the permissions, touch the appropriate choice:
  * While using the app
  * Only this time
  * Deny 
 
-Your profile picture and username will appear under the audio channel.
-
-## How Do I Exit an Audio Channel?
+### How Do I Exit a Video Call?
 
 1. Click on the **Disconnect** button.
+
+![Disconnect button to leave a video call.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-leave-video-arrow.PNG)
 
 ## Direct Messages
 
@@ -100,15 +121,23 @@ When you send a direct message to another member:
 ### Send a Direct Message to an Individual Member
 
 1. Long press on a member's profile picture.
+
 2. Touch **Message**.
+
+![Message button to send a direct message to an individual.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-individual-dm-context-menu-arrow.PNG)
 
 ### Send a Direct Message to a Group
 
 To send a direct message to multiple members:
 
 1. Click on the **Home** server.
+
 2. Click on the **Invite friends to message** button to the right of **Direct Messages**. It will look like a chat bubble with a plus sign in the upper-right corner.
+
+![Message button to send a direct message to a group.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-group-dm-arrow.PNG)
+
 3. Select the members you want to include in the direct message conversation.
+
 4. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
 
 Instead of a single profile picture and username, a **Group Direct Message** conversation displays:
@@ -163,7 +192,7 @@ A ping is a message to another community member meant to draw their attention to
 
 2. Begin typing the username of the member you want to ping. Continue to type the username until the desired name and profile picture appear over the message text box.
 
-![List of available members for a ping.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping.PNG)
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping.PNG" width="250">
 
 3. Touch the desired name.  *Optional:* You can send a ping to an entire group, such as **@Moderators** or **@Administrators**. If you do not see an option to send to an entire group, the option may be restricted by channel permissions.
 
@@ -172,11 +201,11 @@ A ping is a message to another community member meant to draw their attention to
 Discord will:
 * notify the pinged community member that they have new mentions
 
-![New mentions.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-new-mentions.PNG)  
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-new-mentions.PNG" width="250">  
 
 * place a red number next to the channel containing the ping 
 
-![Red number next to channel containing the ping.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-channel-red-number.PNG)
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-channel-red-number.PNG" width="250">
 
 * highlight the ping itself in yellow 
 

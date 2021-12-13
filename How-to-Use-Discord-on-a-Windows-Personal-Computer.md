@@ -196,7 +196,7 @@ Discord will:
 2. Select **Upload a File**.
 3. Navigate to the file you want to upload. Select the file, then click on the **Open** button.
 
-![Context Menu for Upload](https://github.com/Melia2323/user-assistance/blob/main/discord-upload-file.PNG)
+![Context Menu for Upload](https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-upload-file.PNG)
 
 ## How Do I Share a Link to a Website?
 
@@ -207,7 +207,7 @@ Discord will:
 
 Your link will be posted in the channel.
 
-![Discord link.](https://github.com/Melia2323/user-assistance/blob/main/discord-link.PNG)
+![Discord link.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-link.PNG)
 
 *Note:* If you want to add a description or a comment to your link, create a separate message above or below the link. You must post the link and the comment quickly to keep the two items next to one another.
 
@@ -221,7 +221,7 @@ If you want to look at the pinned messages in a channel:
 
 1. Click on the **Pinned Messages** button. It looks like a thumb tack or pin. 
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-pin-arrow.PNG" width="750">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-pin-arrow.PNG" width="750">
 
 2. If there are multiple pinned messages, use the scrollbar to navigate through them.
 
@@ -246,7 +246,7 @@ To unpin a message:
 1. Navigate to the pinned message in **Pinned Messages**. See [To Look at Pinned Messages](#To-Look-at-Pinned-Messages).
 2. Move your cursor over the pinned message. Click on **Jump** to move to the location of the original message posted in the conversation.
 
-<img src="https://github.com/Melia2323/user-assistance/blob/main/discord-unpin-jump-arrow.PNG" width="600">
+<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-unpin-jump-arrow.PNG" width="600">
 
 3. Move your cursor over the original message. A small context menu will appear on the right side of the screen. 
 4. Click on the **More** button. It looks like three dots.
@@ -307,7 +307,7 @@ If you ping a moderator, there is no need to describe the context or location. D
 
 For example, if you notice someone selling knock-off sunglasses in a channel named `#pets`, you can simply send a ping. If the message is older and further back in the conversation, you can reply to the original, questionable message and include a ping in your message.
 
-![Sample ping.](https://github.com/Melia2323/user-assistance/blob/main/discord-ping-yellow.PNG) 
+![Sample ping.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-yellow.PNG) 
 
 *Note:* The ping is text and will be visible to other members. This is not a way to privately contact a Moderator. 
 

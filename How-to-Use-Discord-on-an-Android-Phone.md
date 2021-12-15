@@ -52,7 +52,7 @@ When an audio channel is in use, you will see the profile pictures of other memb
 
 1. Touch the name of the channel. 
 
-2. Type your message in the message text box.
+2. Touch the message text box, then type your message.
 
 3. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
 
@@ -75,13 +75,9 @@ Your message will appear above the message text box. You have joined the convers
  * Only this time
  * Deny 
 
-Your profile picture and username will appear under the audio channel.
-
-<img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-audio-channel-in-use.jpg" width="250">
-
 ### How Do I Exit Voice Chat?
 
-1. Click on the **Disconnect** button.
+1. Touch the **Disconnect** button.
 
 ![Disconnect button to leave voice chat.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-leave-audio-channel-arrow.PNG)
 
@@ -89,7 +85,7 @@ Your profile picture and username will appear under the audio channel.
 
 1. Touch the name of the audio channel where you want to join the conversation. 
 
-2. A pop-up window will appear. Touch the video button.
+2. A pop-up window will appear. Touch the video button. It looks like a video camera.
 
 ![This is the join video button.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-join-video-arrow.PNG)
 
@@ -105,7 +101,9 @@ Your profile picture and username will appear under the audio channel.
 
 ### How Do I Exit a Video Call?
 
-1. Click on the **Disconnect** button.
+1. Touch the **Disconnect** button. 
+
+*Note:* If the **Disconnect** button is not visible, you may need to touch your screen to make the context bar appear, then touch the **Disconnect** button.
 
 ![Disconnect button to leave a video call.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-leave-video-arrow.PNG)
 
@@ -130,13 +128,13 @@ When you send a direct message to another member:
 
 To send a direct message to multiple members:
 
-1. Click on the **Home** server.
+1. Touch the **Home** server.
 
-2. Click on the **Invite friends to message** button to the right of **Direct Messages**. It will look like a chat bubble with a plus sign in the upper-right corner.
+2. Touch the **Invite friends to message**. It looks like a chat bubble with a plus sign in the upper-right corner.
 
 ![Message button to send a direct message to a group.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-group-dm-arrow.PNG)
 
-3. Select the members you want to include in the direct message conversation.
+3. Select the members you want to include in the direct message conversation. You can select up to 9 members.
 
 4. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
 
@@ -152,7 +150,9 @@ Instead of a single profile picture and username, a **Group Direct Message** con
 
 2. Touch the **Reply** button. It looks like an arrow.
 
-3. Type your message in the message text box and touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
+3. Touch the message text box, then type your message.
+
+4. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
 
 Your reply will appear with a link to the original message. 
 
@@ -194,7 +194,7 @@ A ping is a message to another community member meant to draw their attention to
 
 <img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping.PNG" width="250">
 
-3. Touch the desired name.  *Optional:* You can send a ping to an entire group, such as **@Moderators** or **@Administrators**. If you do not see an option to send to an entire group, the option may be restricted by channel permissions.
+3. Touch the desired name. *Optional:* You can send a ping to an entire group, such as **@Moderators** or **@Administrators**. If you do not see an option to send to an entire group, the option may be restricted by channel permissions.
 
 4. Type the rest of your message (if any), then touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
 

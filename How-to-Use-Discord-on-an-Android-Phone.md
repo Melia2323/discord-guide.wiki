@@ -1,7 +1,9 @@
 # Table of Contents
 1. [What is Discord?](#What-is-Discord)
 2. [Communicating with Others](#Communicating-with-Others)
-
+3. [Sharing Media](#Sharing-media)
+4. [General Use](#General-Use)
+5. [When You Need Help](#When-You-Need-Help)
 ---
 
 # What is Discord?
@@ -114,6 +116,9 @@ Direct messages are direct, private conversations with other members. If you thi
 When you send a direct message to another member:
 
 * Discord will create a room for the conversation in the **Home** server. 
+
+![Red arrow pointing to the Home server.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-home-server-arrow.PNG)
+
 * Each conversation will appear under the **Direct Messages** list, along with the profile picture and username of the member with whom you are having the conversation.
 
 ### Send a Direct Message to an Individual Member
@@ -179,6 +184,8 @@ To add an emoji to another member's message:
 1. Long press the other member's message. A context menu will appear.
 
 2. Select an emoji. If the emoji you want is not displayed, touch the **Emoji** button. It looks like a smiley face with a plus sign in the upper right corner.
+
+![Red arrow pointing to the Emoji button.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-emoji-button-arrow.PNG)
 
 3. Select the emoji you want from the pop-up menu.
 

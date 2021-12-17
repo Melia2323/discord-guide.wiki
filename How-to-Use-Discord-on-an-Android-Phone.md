@@ -342,7 +342,7 @@ If you ping a moderator, there is no need to describe the context or location. D
 
 For example, if you notice someone selling knock-off sunglasses in a channel named `#pets`, you can simply send a ping. If the message is older and further back in the conversation, you can reply to the original, questionable message and include a ping in your message.
 
-![Sample ping.](https://github.com/Melia2323/user-assistance/blob/main/discord-ping-yellow.PNG) 
+![Sample ping.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-yellow.PNG) 
 
 *Note:* The ping is text and will be visible to other members. This is not a way to privately contact a Moderator. 
 

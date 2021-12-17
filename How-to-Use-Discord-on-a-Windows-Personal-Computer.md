@@ -194,9 +194,10 @@ Discord will:
 
 1. Click on the plus sign icon to the left of the message text box.
 2. Select **Upload a File**.
-3. Navigate to the file you want to upload. Select the file, then click on the **Open** button.
 
 ![Context Menu for Upload](https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-upload-file.PNG)
+
+3. Navigate to the file you want to upload. Select the file, then click on the **Open** button.
 
 ## How Do I Share a Link to a Website?
 
@@ -263,7 +264,7 @@ To unpin a message:
 When you choose to join a Discord community, there can be a significant amount of conversation and notifications, including messages that push to your phone and audio pings. If the conversation is too "loud" you can always adjust your notification settings. 
 
 1. Right-click on the server.
-2. Select **Notification Settings** from the context menu
+2. Select **Notification Settings** from the context menu.
 3. The pop-up window will allow you to adjust your notification settings, including options for:
   * mute the server entirely
   * select if you want to be notified for

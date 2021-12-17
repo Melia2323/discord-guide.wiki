@@ -223,3 +223,140 @@ Discord will:
 [Return to Table of Contents](#Table-of-contents)
 
 ---
+
+# Sharing Media
+
+## How Do I Upload a Picture?
+
+**Prerequisite:** You must have a picture or file you want to upload. The file should be saved in an easy to find location on your phone.
+
+1. Touch the plus sign icon to the left of the message text box.
+2. Navigate to the file you want to upload. 
+3. Touch the file, then touch the **Send** button. It looks like a paper airplane or a right-pointing arrow. 
+
+## How Do I Share a Link to a Website?
+
+1. Navigate to the website.
+2. Copy the URL from the location bar.  
+*Example:* https://www.youtube.com/
+3. Paste the URL into the text message box, then touch **Send**. It looks like a paper airplane or a right-pointing arrow.
+
+Your link will be posted in the channel.
+
+![User message with a link to YouTube.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-link.PNG)
+
+*Note:* If you want to add a description or a comment to your link, create a separate message above or below the link. You must post the link and the comment quickly to keep the two items next to one another.
+
+## What is a Pin and How Do I Pin Things?
+
+A pin "pins" messages to the top of a channel, making the information easy to find. Think of it like a sticky note.
+
+### To Look at Pinned Messages
+
+If you want to look at the pinned messages in a channel:
+
+1. Touch the name of the channel where you want to check the pins.
+
+2. Swipe left.
+
+2. Touch the **Pins** button. It looks like a thumb tack or pin. 
+
+![Red arrow pointing at Pin button.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-pin-arrow.PNG)
+
+2. If there are multiple pinned messages, swipe down to navigate through them.
+
+### Pin a Message
+
+To pin a message:
+
+**Prerequisite:** Create and post the message to the channel.
+
+1. Long press the message you want to pin. A context menu will appear.
+2. Select **Pin** from the context menu.
+4. A pop-up window will ask if you are sure you want to pin the message. To confirm, touch the **Pin** button.
+
+For example, if you are part of a book club in Discord, it may be helpful to pin information like the date and time the book club meets, or a link to the current book the book club is reading. 
+
+*Note:* If the option to pin a message does not appear when you click on the **More** button, the ability for members to pin items may be disabled in the channel permission settings. However, other members (such as moderators and administrators) may have permissions that allow them to pin messages in the channel.
+
+### To Unpin a Message
+
+To unpin a message:
+1. Navigate to the pinned message in **Pins**. See [To Look at Pinned Messages](#To-Look-at-Pinned-Messages).
+2. Long press the pinned message. A context menu will appear.
+3. From the context menu, select **Unpin**.
+4. A pop-up window will ask if you are sure you want to remove the pinned message. To confirm, touch the **Unpin** button.
+
+[Return to Table of Contents](#Table-of-contents)
+
+---
+
+# General Use
+
+## How Do I Turn Off Notifications?
+
+When you choose to join a Discord community, there can be a significant amount of conversation and notifications, including messages that push to your phone and audio pings. If the conversation is too "loud" you can always adjust your notification settings. 
+
+1. Long press on the server.
+2. Select **Notifications** from the context menu.
+3. The **Notification Settings* screen will allow you to adjust your notification settings, including options for:
+  * mute the server entirely for a specified length of time, or until you turn notifications back on
+  * select if you want to be notified for
+    * all messages
+    * only pings specific to you (@YourMemberName)
+    * nothing  
+  * suppress server or channel-wide messages directed to @everyone and @here  
+  * disable mobile push notifications
+
+## How do I Add a Friend?
+
+1. Long press a member's profile picture.
+2. Select **Add Friend** from the context menu.
+
+Discord will send a message to the member notifying the member of your request. The other member must accept your friend request before their username and profile picture will appear under **Friends**.
+
+[Return to Table of Contents](#Table-of-contents)
+
+---
+# When You Need Help
+
+## Need Help with Using Discord Features?
+
+If you are not finding the information you need on this wiki, other Discord help resources are:
+
+| Resource | How to Access |
+| :--- | :--- |
+| Discord Help | Use an internet browser to search for Discord Support. |
+| Melia2323 | Contact Melia2323 and request an item be added to this wiki. |
+
+## Need a Moderator?
+
+Whenever you have a large group of people in one place, you will also have misunderstandings and conflict. Moderators can settle disputes, delete messages, and discipline or ban members displaying bad behavior. If you need assistance, there are several ways to contact a Moderator. 
+
+### Ping a Moderator
+
+See: 
+[How Do I Ping Someone?](#How-Do-I-Ping-Someone)
+
+If you ping a moderator, there is no need to describe the context or location. Discord will notify the moderator what channel the ping is in.
+
+For example, if you notice someone selling knock-off sunglasses in a channel named `#pets`, you can simply send a ping. If the message is older and further back in the conversation, you can reply to the original, questionable message and include a ping in your message.
+
+![Sample ping.](https://github.com/Melia2323/user-assistance/blob/main/discord-ping-yellow.PNG) 
+
+*Note:* The ping is text and will be visible to other members. This is not a way to privately contact a Moderator. 
+
+### Direct Message a Moderator
+
+If you want to contact a Moderator in a way that is not visible to other members, send a direct message. 
+
+See:
+[Send a Direct Message to an Individual Member](#Send-a-Direct-Message-to-an-Individual-Member)
+
+You will need to describe the context of the question/issue and give the channel location.
+
+For example, if you notice someone selling knock-off sunglasses in a channel named `#pets`, you can send a direct message to a Moderator similar to: "Can you please come to #pets and look at this message from SellingSunglassesCheap?" 
+
+[Return to Table of Contents](#Table-of-contents)
+
+---

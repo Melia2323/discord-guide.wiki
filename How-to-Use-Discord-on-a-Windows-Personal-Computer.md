@@ -54,7 +54,7 @@ When an audio channel is in use, you will see the profile pictures of other memb
 ## How do I Chat in a Text Channel?
 
 1. Click on the name of the channel. 
-2. Type your message in the message text box.
+2. Click on the message text box, then type your message.
 3. Press enter.
 
 Your message will appear above the message text box. You have joined the conversation.

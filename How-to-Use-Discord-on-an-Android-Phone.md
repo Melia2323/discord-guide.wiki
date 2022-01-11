@@ -299,7 +299,7 @@ When you choose to join a Discord community, there can be a significant amount o
 
 1. Long press on the server.
 2. Select **Notifications** from the context menu.
-3. The **Notification Settings* screen will allow you to adjust your notification settings, including options for:
+3. The **Notification Settings** screen will allow you to adjust your notification settings, including options for:
   * mute the server entirely for a specified length of time, or until you turn notifications back on
   * select if you want to be notified for
     * all messages

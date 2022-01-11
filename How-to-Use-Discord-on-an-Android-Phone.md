@@ -18,7 +18,7 @@ Discord communities are called servers. Inside each server, there are multiple t
 
 Channels are the places where conversations happen. 
 
-The name of the channel indicates the topic of the conversation. If you click on a channel with the name `# pets`, the content should be about pets. There are several types of channels, but the two you are most likely to use are text and audio. 
+The name of the channel indicates the topic of the conversation. If you enter a channel with the name `# pets`, the content should be about pets. There are several types of channels, but the two you are most likely to use are text and audio. 
 
 **Text channels** have a hashtag in front of the channel name.
 
@@ -83,7 +83,7 @@ Your message will appear above the message text box. You have joined the convers
 
 ![Disconnect button to leave voice chat.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-leave-audio-channel-arrow.PNG)
 
-### Video Call
+### Video Chat
 
 1. Touch the name of the audio channel where you want to join the conversation. 
 
@@ -101,13 +101,13 @@ Your message will appear above the message text box. You have joined the convers
  * Only this time
  * Deny 
 
-### How Do I Exit a Video Call?
+### How Do I Exit a Video Chat?
 
 1. Touch the **Disconnect** button. 
 
 *Note:* If the **Disconnect** button is not visible, you may need to touch your screen to make the context bar appear, then touch the **Disconnect** button.
 
-![Disconnect button to leave a video call.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-leave-video-arrow.PNG)
+![Disconnect button to leave a video chat.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-leave-video-arrow.PNG)
 
 ## Direct Messages
 
@@ -151,9 +151,9 @@ Instead of a single profile picture and username, a **Group Direct Message** con
 
 ## How Do I Reply to a Message?
 
-1. Long press other member's message. A context menu will appear.
+1. Long press the other member's message. A context menu will appear.
 
-2. Touch the **Reply** button. It looks like an arrow.
+2. Touch **Reply**.
 
 3. Touch the message text box, then type your message.
 
@@ -171,7 +171,7 @@ Your reply will appear with a link to the original message.
 
 2. Touch **Delete**.
 
-3. A deletion confirmation window will appear. Click on the red Delete button. 
+3. A deletion confirmation window will appear. Touch the red Delete button. 
 
 Your message will be removed from the chat.
 
@@ -277,7 +277,7 @@ To pin a message:
 
 For example, if you are part of a book club in Discord, it may be helpful to pin information like the date and time the book club meets, or a link to the current book the book club is reading. 
 
-*Note:* If the option to pin a message does not appear when you click on the **More** button, the ability for members to pin items may be disabled in the channel permission settings. However, other members (such as moderators and administrators) may have permissions that allow them to pin messages in the channel.
+*Note:* If the option to pin a message does not appear, the ability for members to pin items may be disabled in the channel permission settings. However, other members (such as moderators and administrators) may have permissions that allow them to pin messages in the channel.
 
 ### To Unpin a Message
 

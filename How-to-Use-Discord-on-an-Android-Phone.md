@@ -259,11 +259,11 @@ If you want to look at the pinned messages in a channel:
 
 2. Swipe left.
 
-2. Touch the **Pins** button. It looks like a thumb tack or pin. 
+3. Touch the **Pins** button. It looks like a thumb tack or pin. 
 
 ![Red arrow pointing at Pin button.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-pin-arrow.PNG)
 
-2. If there are multiple pinned messages, swipe down to navigate through them.
+4. If there are multiple pinned messages, swipe down to navigate through them.
 
 ### Pin a Message
 

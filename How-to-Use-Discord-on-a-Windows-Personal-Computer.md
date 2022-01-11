@@ -19,7 +19,7 @@ Discord communities are called servers. Inside each server, there are multiple t
 
 Channels are the places where conversations happen. 
 
-The name of the channel indicates the topic of the conversation. If you click on a channel with the name `# pets`, the content should be about pets. There are several types of channels, but the two you are most likely to use are text and audio. 
+The name of the channel indicates the topic of the conversation. If you enter a channel with the name `# pets`, the content should be about pets. There are several types of channels, but the two you are most likely to use are text and audio. 
 
 **Text channels** have a hashtag in front of the channel name.
 
@@ -63,6 +63,8 @@ Your message will appear above the message text box. You have joined the convers
 
 ## How do I Chat in an Audio Channel?
 
+### Voice Chat
+
 1. Click on the name of the channel where you want to join the conversation. 
 
 Your profile picture and username will appear under the audio channel.
@@ -71,11 +73,24 @@ Your profile picture and username will appear under the audio channel.
 
 <img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-enter-audio-arrow.PNG" width="625">
 
-## How Do I Exit an Audio Channel?
+### How Do I Exit Voice Chat?
 
 1. Click on the **Disconnect** button.
 
 <img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-leave-audio-channel-arrow.PNG" width="450">
+
+### Video Chat
+
+1. Click on the name of the channel where you want to join the conversation.
+2. Click on the **Video** button.
+
+![Button to join video chat.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-enter-video-arrow.PNG)
+
+### How Do I Exit a Video Chat?
+
+1. Click on the **Disconnect** button.
+
+![Disconnect button to leave video chat.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-leave-video-channel-arrow.PNG)
 
 ## Direct Messages
 
@@ -83,7 +98,10 @@ Direct messages are direct, private conversations with other members. If you thi
 
 When you send a direct message to another member:
 
-* Discord will create a room for the conversation in the **Home** server. 
+* Discord will create a room for the conversation in the **Home** server.
+
+![Home server with the Discord logo.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-home-server-arrow.PNG)
+
 * Each conversation will appear under the **Direct Messages** list, along with the profile picture and username of the member with whom you are having the conversation.
 
 ### Send a Direct Message to an Individual Member
@@ -98,6 +116,9 @@ To send a direct message to multiple members:
 
 1. Click on the **Home** server.
 2. Click on the plus sign to the right of **Direct Messages** at the top of the Direct Messages list.
+
+![Plus sign to create a direct message to a group.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/computer-images/discord-group-dm-arrow.PNG)
+
 3. Select the members you want to include in the direct message conversation.
 4. Click on **Create Group DM** button.
 
@@ -239,7 +260,7 @@ To pin a message:
 
 For example, if you are part of a book club in Discord, it may be helpful to pin information like the date and time the book club meets, or a link to the current book the book club is reading. 
 
-*Note:* If the option to pin a message does not appear when you click on the **More** button, the ability for members to pin items may be disabled in the channel permission settings. However, other members (such as moderators and administrators) may have permissions that allow them to pin messages in the channel.
+*Note:* If the option to pin a message does not appear, the ability for members to pin items may be disabled in the channel permission settings. However, other members (such as moderators and administrators) may have permissions that allow them to pin messages in the channel.
 
 ### To Unpin a Message
 

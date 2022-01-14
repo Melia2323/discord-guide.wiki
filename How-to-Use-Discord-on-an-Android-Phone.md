@@ -139,15 +139,15 @@ To send a direct message to multiple members:
 
 ![Message button to send a direct message to a group.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-group-dm-arrow.PNG)
 
-3. Select the members you want to include in the direct message conversation. You can select up to 9 members.
+3. Select the members you want to include in the conversation. You can select up to 9 members.
 
 4. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
 
-Instead of a single profile picture and username, a **Group Direct Message** conversation displays:
+Instead of a single profile picture and username, a Group Direct Message conversation displays:
 
 * a generic profile picture indicating multiple members
 * a room/conversation name instead of a username
-* the number of participants in the direct message room/conversation
+* the number of participants in the room/conversation
 
 ## How Do I Reply to a Message?
 
@@ -171,7 +171,7 @@ Your reply will appear with a link to the original message.
 
 2. Touch **Delete**.
 
-3. A deletion confirmation window will appear. Touch the red Delete button. 
+3. A deletion confirmation window will appear. Touch the red **Delete** button. 
 
 Your message will be removed from the chat.
 
@@ -187,7 +187,7 @@ To add an emoji to another member's message:
 
 ![Red arrow pointing to the Emoji button.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/phone-images/phone-discord-emoji-button-arrow.PNG)
 
-3. Select the emoji you want from the pop-up menu.
+3. A pop-up menu will appear. Touch the desired emoji.
 
 ## What is a Ping?
 
@@ -201,9 +201,11 @@ A ping is a message to another community member meant to draw their attention to
 
 <img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping.PNG" width="250">
 
-3. Touch the desired name. *Optional:* You can send a ping to an entire group, such as **@Moderators** or **@Administrators**. If you do not see an option to send to an entire group, the option may be restricted by channel permissions.
+3. Touch the desired name.
 
 4. Type the rest of your message (if any), then touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
+
+*Note*: Depending on permission settings, you may be able to send a ping to an entire group, such as **@Moderators** or **@Administrators**. If the option to ping an entire group is available, the group name will appear in the list of member usernames.
 
 Discord will:
 * notify the pinged community member that they have new mentions
@@ -214,11 +216,11 @@ Discord will:
 
 <img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-channel-red-number.PNG" width="250">
 
-* highlight the ping itself in yellow 
+* highlight the ping in yellow 
 
 ![This is what a ping looks like.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-yellow.PNG)
 
-*Note:* Depending on the member's notification settings, they may also receive an audio notification on their phone.
+*Note:* Depending on the member's notification settings, they may receive an audio notification on their phone.
 
 [Return to Table of Contents](#Table-of-contents)
 
@@ -275,9 +277,9 @@ To pin a message:
 2. Select **Pin** from the context menu.
 4. A pop-up window will ask if you are sure you want to pin the message. To confirm, touch the **Pin** button.
 
-For example, if you are part of a book club in Discord, it may be helpful to pin information like the date and time the book club meets, or a link to the current book the book club is reading. 
+*Note:* If you need to pin an item but the pin option is unavailable, ask for help. Some members (such as moderators and administrators) may have permissions that allow them to pin messages in channels where the pin option is unavailable to others. See: [Direct Message a Moderator](#Direct-Message-a-Moderator)
 
-*Note:* If the option to pin a message does not appear, the ability for members to pin items may be disabled in the channel permission settings. However, other members (such as moderators and administrators) may have permissions that allow them to pin messages in the channel.
+*Example*: If you are part of a book club that meets in a Discord channel, it may be helpful to pin information like the date and time the book club meets, or a link to the current book the book club is reading. 
 
 ### To Unpin a Message
 
@@ -340,11 +342,11 @@ See:
 
 If you ping a moderator, there is no need to describe the context or location. Discord will notify the moderator what channel the ping is in.
 
-For example, if you notice someone selling knock-off sunglasses in a channel named `#pets`, you can simply send a ping. If the message is older and further back in the conversation, you can reply to the original, questionable message and include a ping in your message.
+*Note:* The ping is text and will be visible to other members. This is not a way to privately contact a Moderator. 
+
+*Example*: If you notice someone selling knock-off sunglasses in a channel named `#pets`, you can add a new post and include a ping. If the message is older and further back in the conversation, you can reply to the original message and include a ping in your reply.
 
 ![Sample ping.](https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-yellow.PNG) 
-
-*Note:* The ping is text and will be visible to other members. This is not a way to privately contact a Moderator. 
 
 ### Direct Message a Moderator
 
@@ -353,9 +355,9 @@ If you want to contact a Moderator in a way that is not visible to other members
 See:
 [Send a Direct Message to an Individual Member](#Send-a-Direct-Message-to-an-Individual-Member)
 
-You will need to describe the context of the question/issue and give the channel location.
+If you notice someone selling knock-off sunglasses in a channel named `#pets`, you can send a direct message to a Moderator with information about the channel, the other member, and the context. *Example*: "Can you please come to #pets and look at the messages from SellingSunglassesCheap?" 
 
-For example, if you notice someone selling knock-off sunglasses in a channel named `#pets`, you can send a direct message to a Moderator similar to: "Can you please come to #pets and look at this message from SellingSunglassesCheap?" 
+*Note*: Take a screenshot of the message if you can and include it in your direct message to the Moderator. See: [How Do I Upload a Picture?](#How-Do-I-Upload-a-Picture). It can be difficult for a moderator to take appropriate action if the member deletes their message and there is no record of bad behavior or breaking the rules.
 
 [Return to Table of Contents](#Table-of-contents)
 

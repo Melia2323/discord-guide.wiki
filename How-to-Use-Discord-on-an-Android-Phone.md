@@ -277,7 +277,7 @@ To pin a message:
 2. Select **Pin** from the context menu.
 4. A pop-up window will ask if you are sure you want to pin the message. To confirm, touch the **Pin** button.
 
-*Note:* If you need to pin an item but the pin option is unavailable, ask for help. Some members (such as moderators and administrators) may have permissions that allow them to pin messages in channels where the pin option is unavailable to others. See: [Direct Message a Moderator](#Direct-Message-a-Moderator)
+*Note:* If you need to pin an item but the pin option is unavailable, ask for help. Some members (such as moderators and administrators) may have permissions that allow them to pin messages in channels where the pin option is unavailable to others. See: [Direct Message a Moderator](#Direct-Message-a-Moderator).
 
 *Example*: If you are part of a book club that meets in a Discord channel, it may be helpful to pin information like the date and time the book club meets, or a link to the current book the book club is reading. 
 
@@ -338,7 +338,7 @@ Whenever you have a large group of people in one place, you will also have misun
 ### Ping a Moderator
 
 See: 
-[How Do I Ping Someone?](#How-Do-I-Ping-Someone)
+[How Do I Ping Someone?](#How-Do-I-Ping-Someone).
 
 If you ping a moderator, there is no need to describe the context or location. Discord will notify the moderator what channel the ping is in.
 
@@ -353,7 +353,7 @@ If you ping a moderator, there is no need to describe the context or location. D
 If you want to contact a Moderator in a way that is not visible to other members, send a direct message. 
 
 See:
-[Send a Direct Message to an Individual Member](#Send-a-Direct-Message-to-an-Individual-Member)
+[Send a Direct Message to an Individual Member](#Send-a-Direct-Message-to-an-Individual-Member).
 
 If you notice someone selling knock-off sunglasses in a channel named `#pets`, you can send a direct message to a Moderator with information about the channel, the other member, and the context. *Example*: "Can you please come to #pets and look at the messages from SellingSunglassesCheap?" 
 

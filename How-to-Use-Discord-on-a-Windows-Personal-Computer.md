@@ -346,7 +346,7 @@ See:
 
 If you notice someone selling knock-off sunglasses in a channel named `#pets`, you can send a direct message to a Moderator with information about the channel, the other member, and the context. *Example*: "Can you please come to #pets and look at the messages from SellingSunglassesCheap?" 
 
-*Note*: Take a screenshot of the message if you can and include it in your direct message to the Moderator. See: [Upload a Picture](#Upload-a-Picture). It can be difficult for a moderator to take appropriate action if the member deletes their message and there is no record of bad behavior or breaking the rules.
+*Note*: Take a screenshot of the message if you can and include it in your direct message to the Moderator. See: [How Do I Upload a Picture?](#How-Do-I-Upload-a-Picture). It can be difficult for a moderator to take appropriate action if the member deletes their message and there is no record of bad behavior or breaking the rules.
 
 [Return to Table of Contents](#Table-of-contents)
 

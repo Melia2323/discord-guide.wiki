@@ -252,8 +252,6 @@ If you want to look at the pinned messages in a channel:
 
 ### Pin a Message
 
-To pin a message:
-
 **Prerequisite:** Create and post the message to the channel.
 
 1. Move your cursor over the message you want to pin. A small context menu will appear on the right side of the screen.
@@ -262,7 +260,7 @@ To pin a message:
 4. A pop-up window will appear. Confirm that you have selected the correct message, then click the **Oh yeah. Pin it** button.
 
 
-*Note:* Depending on permissions, the option for members to pin items may be unavailable. If the option to pin an item is available, it will appear on the context menu. Some members (such as moderators and administrators) may have permissions that allow them to pin messages in channels where the pin option is unavailable to others. If you need to pin an item but the pin option is unavailable, ask for help. See: [Direct Message a Moderator](#Direct-Message-a-Moderator)
+*Note:* Some members (such as moderators and administrators) may have permissions that allow them to pin messages in channels where the pin option is unavailable to others. If you need to pin an item but the pin option is unavailable, ask for help. See: [Direct Message a Moderator](#Direct-Message-a-Moderator)
 
 *Example*: If you are part of a book club that meets in a Discord channel, it may be helpful to pin information like the date and time the book club meets, or a link to the current book the book club is reading. 
 

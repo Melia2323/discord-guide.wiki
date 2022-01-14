@@ -191,7 +191,7 @@ To add an emoji to another member's message:
 
 ## What is a Ping?
 
-A ping is a message to another community member meant to draw their attention to a specific conversation or item. 
+A ping is a message to another member meant to draw their attention to a specific conversation or item. 
 
 ### How Do I Ping Someone?
 
@@ -208,7 +208,7 @@ A ping is a message to another community member meant to draw their attention to
 *Note*: Depending on permission settings, you may be able to send a ping to an entire group, such as **@Moderators** or **@Administrators**. If the option to ping an entire group is available, the group name will appear in the list of member usernames.
 
 Discord will:
-* notify the pinged community member that they have new mentions
+* notify the pinged member that they have new mentions
 
 <img src="https://github.com/Melia2323/discord-guide/blob/main/images-discord/discord-ping-new-mentions.PNG" width="250">  
 

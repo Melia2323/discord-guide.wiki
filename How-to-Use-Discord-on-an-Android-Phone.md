@@ -56,7 +56,7 @@ When an audio channel is in use, you will see the profile pictures of other memb
 
 2. Touch the message text box, then type your message.
 
-3. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
+3. Touch the **Send** button. It looks like a right-pointing arrow.
 
 Your message will appear above the message text box. You have joined the conversation.
 
@@ -141,7 +141,7 @@ To send a direct message to multiple members:
 
 3. Select the members you want to include in the conversation. You can select up to 9 members.
 
-4. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
+4. Touch the **Send** button.
 
 Instead of a single profile picture and username, a Group Direct Message conversation displays:
 
@@ -157,7 +157,7 @@ Instead of a single profile picture and username, a Group Direct Message convers
 
 3. Touch the message text box, then type your message.
 
-4. Touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
+4. Touch the **Send** button.
 
 Your reply will appear with a link to the original message. 
 
@@ -203,7 +203,7 @@ A ping is a message to another member meant to draw their attention to a specifi
 
 3. Touch the desired name.
 
-4. Type the rest of your message (if any), then touch the **Send** button. It looks like a paper airplane or a right-pointing arrow.
+4. Type the rest of your message (if any), then touch the **Send** button.
 
 *Note*: Depending on permission settings, you may be able to send a ping to an entire group, such as **@Moderators** or **@Administrators**. If the option to ping an entire group is available, the group name will appear in the list of member usernames.
 
@@ -234,14 +234,14 @@ Discord will:
 
 1. Touch the plus sign icon to the left of the message text box.
 2. Navigate to the file you want to upload. 
-3. Touch the file, then touch the **Send** button. It looks like a paper airplane or a right-pointing arrow. 
+3. Touch the file, then touch the **Send** button. 
 
 ## How Do I Share a Link to a Website?
 
 1. Navigate to the website.
 2. Copy the URL from the location bar.  
 *Example:* https://www.youtube.com/
-3. Paste the URL into the text message box, then touch **Send**. It looks like a paper airplane or a right-pointing arrow.
+3. Paste the URL into the text message box, then touch **Send**.
 
 Your link will be posted in the channel.
 
